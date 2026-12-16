@@ -1,4 +1,4 @@
-# English–Konkani Dictionary
+# English Konkani Dictionary
 
 A searchable, offline-capable web app for *An English–Konkani Dictionary* by A. F. X. Maffei (1883).
 Every translation comes from the book (`data/entries.json`, extracted and checked in Phase 2), with its source page.
