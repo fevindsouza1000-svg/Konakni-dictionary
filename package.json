@@ -1,0 +1,25 @@
+{
+  "name": "konkani-dictionary",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build-data": "node scripts/build-data.mjs",
+    "dev": "npm run build-data && next dev",
+    "build": "npm run build-data && next build",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true,
+  "type": "module"
+}
